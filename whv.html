@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working Holiday Visa - Guia Completo por R$ 9</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #fff;
+            color: #333;
+        }
+
+        .header-top {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .header-top h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .header-top p {
+            font-size: 18px;
+            opacity: 0.95;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .price-tag {
+            font-size: 48px;
+            font-weight: 700;
+            margin-top: 20px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .price-tag small {
+            font-size: 24px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: -40px auto 0;
+            padding: 40px 20px 20px;
+            background: white;
+            border-radius: 12px 12px 0 0;
+            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 50px 0;
+        }
+
+        .benefit-item {
+            padding: 20px;
+            background: #f8f9ff;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .benefit-item h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .benefit-item p {
+            color: #555;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .section {
+            margin: 50px 0;
+        }
+
+        .section h2 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .section p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 20px;
+        }
+
+        .countries-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .country-badge {
+            text-align: center;
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .country-badge-label {
+            font-size: 14px;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 12px;
+            margin: 50px 0;
+        }
+
+        .cta-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .cta-section p {
+            font-size: 16px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            color: white;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 18px 40px;
+            background: #ffd700;
+            color: #333;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-button:hover {
+            background: #ffed4e;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .instagram-note {
+            background: #fff9c4;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+            border-left: 4px solid #ffc107;
+        }
+
+        .instagram-note p {
+            color: #333;
+            font-size: 15px;
+            margin: 0;
+        }
+
+        .features-list {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+
+        .features-list h3 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        .feature {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+            align-items: flex-start;
+        }
+
+        .feature-icon {
+            color: #667eea;
+            font-size: 22px;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        .feature-text {
+            color: #555;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .guarantee {
+            text-align: center;
+            padding: 30px;
+            background: #e8f5e9;
+            border-radius: 8px;
+            margin: 40px 0;
+            border: 2px solid #4caf50;
+        }
+
+        .guarantee h3 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .guarantee p {
+            color: #333;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #f5f5f5;
+            padding: 30px 20px;
+            text-align: center;
+            color: #666;
+            font-size: 13px;
+            margin-top: 50px;
+        }
+
+        .footer-links {
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .secondary-cta {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 30px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            border: 2px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .secondary-cta:hover {
+            background: #f8f9ff;
+        }
+
+        .social-proof {
+            text-align: center;
+            padding: 40px 20px;
+            background: #f8f9ff;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+
+        .social-proof h3 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .testimonial {
+            display: inline-block;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 10px 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            font-size: 14px;
+            color: #555;
+            max-width: 280px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .header-top h1 {
+                font-size: 32px;
+            }
+
+            .price-tag {
+                font-size: 36px;
+            }
+
+            .price-tag small {
+                font-size: 18px;
+            }
+
+            .cta-section h2 {
+                font-size: 24px;
+            }
+
+            .section h2 {
+                font-size: 22px;
+            }
+
+            .container {
+                padding: 30px 15px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-top">
+        <h1>🌍 Working Holiday Visa</h1>
+        <p>Seu guia completo para viajar e trabalhar no exterior</p>
+        <p style="color: white; font-size: 16px; opacity: 0.9; text-decoration: line-through; margin-bottom: 8px;">de R$ 197</p>
+        <div class="price-tag">R$ <small>9</small></div>
+        <p style="color: #ffd700; font-size: 14px; margin-top: 10px; font-weight: 600;">Valor social por tempo limitado</p>
+    </div>
+
+    <div class="container">
+        <div class="benefits">
+            <div class="benefit-item">
+                <h3>✅ 5 Países</h3>
+                <p>Informações completas de Alemanha, França, Nova Zelândia, Austrália e Coreia do Sul</p>
+            </div>
+
+            <div class="benefit-item">
+                <h3>💰 Custos Reais</h3>
+                <p>Quanto você precisa comprovar, quanto custa cada visto e quanto investir no total</p>
+            </div>
+
+            <div class="benefit-item">
+                <h3>📋 Passo-a-Passo</h3>
+                <p>Instruções simples de cada etapa do processo, começando do zero</p>
+            </div>
+
+            <div class="benefit-item">
+                <h3>🇪🇺 Dupla Cidadania</h3>
+                <p>Seção especial com outras opções se você tem passaporte europeu</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Países Inclusos</h2>
+            <div class="countries-preview">
+                <div>
+                    <div class="country-badge">🇩🇪</div>
+                    <div class="country-badge-label">Alemanha</div>
+                </div>
+                <div>
+                    <div class="country-badge">🇫🇷</div>
+                    <div class="country-badge-label">França</div>
+                </div>
+                <div>
+                    <div class="country-badge">🇳🇿</div>
+                    <div class="country-badge-label">Nova Zelândia</div>
+                </div>
+                <div>
+                    <div class="country-badge">🇦🇺</div>
+                    <div class="country-badge-label">Austrália</div>
+                </div>
+                <div>
+                    <div class="country-badge">🇰🇷</div>
+                    <div class="country-badge-label">Coreia do Sul</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="features-list">
+            <h3>📚 O que você recebe</h3>
+            <div class="feature">
+                <div class="feature-icon">✓</div>
+                <div class="feature-text">Introdução explicando o que é Working Holiday Visa e como funciona de verdade</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✓</div>
+                <div class="feature-text">Para cada país: idade mínima, duração do visto, quanto comprovar, custos de taxa e seguro</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✓</div>
+                <div class="feature-text">Passo-a-passo simplificado com as 6 etapas principais de cada processo</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✓</div>
+                <div class="feature-text">Informações de dupla cidadania europeia e como isso muda suas opções</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✓</div>
+                <div class="feature-text">Linguagem simples, sem jargão complicado, acessível para qualquer nível</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✓</div>
+                <div class="feature-text">Acesso interativo. Filtra por país, por tipo de cidadania, sem poluição</div>
+            </div>
+        </div>
+
+        <div class="guarantee">
+            <h3>🎯 Garantia de satisfação</h3>
+            <p>Se achar que o guia não tem valor, você tem 7 dias para pedir reembolso. Sem pergunta, sem burocracia.</p>
+        </div>
+
+        <div class="cta-section">
+            <h2>Pronto para começar a planejar?</h2>
+            <p>Por apenas R$ 9, você tem acesso ao guia completo com tudo que precisa saber para aplicar para seu Working Holiday Visa</p>
+            <a href="https://pay.cakto.com.br/9mcx234_1048513" class="cta-button" target="_blank">Comprar por R$ 9</a>
+            <div class="secondary-cta-container">
+                <p style="margin-top: 20px; font-size: 13px; opacity: 0.8;">Pagamento seguro via Cakto. Acesso imediato após pagamento.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Quem pode se beneficiar desse guia</h2>
+            <p>Você quer trabalhar e viajar no exterior mas não sabe por onde começar</p>
+            <p>Não sabe qual país escolher ou quais são suas opções reais</p>
+            <p>Quer informações práticas e reais, não teórica vaga</p>
+            <p>Tem dúvida sobre comprovação financeira e custos totais</p>
+            <p>Quer um passo-a-passo direto sem perder tempo</p>
+        </div>
+
+        <div class="social-proof">
+            <h3>O que as pessoas estão falando</h3>
+            <div class="testimonial">
+                "Achei muito útil ter tudo em um lugar. Não precisei ficar procurando em 10 sites diferentes"
+            </div>
+            <div class="testimonial">
+                "A parte de custos foi excelente. Não fazia ideia quanto realmente ia gastar"
+            </div>
+            <div class="testimonial">
+                "Simples demais. Sem complicação. Exatamente o que eu procurava"
+            </div>
+        </div>
+
+        <div class="cta-section" style="margin-top: 50px;">
+            <h2>Últimos detalhes</h2>
+            <p style="margin-bottom: 10px; font-size: 16px;">R$ 9 é um valor de lançamento. Pode mudar em breve.</p>
+            <a href="https://pay.cakto.com.br/9mcx234_1048513" class="cta-button" target="_blank">Comprar agora</a>
+        </div>
+
+        <footer>
+            <div class="footer-links">
+                <a href="#">Termos de uso</a>
+                <a href="#">Política de privacidade</a>
+                <a href="#">Contato</a>
+            </div>
+            <p>&copy; 2025 Working Holiday Visa Guia. Todos os direitos reservados.</p>
+            <p style="margin-top: 15px; font-size: 12px; opacity: 0.8;">Este guia contém informações baseadas em dados públicos de 2025-2026. Sempre consulte fontes oficiais antes de aplicar.</p>
+        </footer>
+    </div>
+
+
+</body>
+</html>
