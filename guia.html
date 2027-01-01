@@ -449,6 +449,53 @@
         .modal-content { margin: 0 auto; width: 100%; max-width: 900px; min-height: 100%; max-height: none; overflow: visible; border-radius: 0; box-shadow: none; box-sizing: border-box; padding: 0 24px 60px; }
         .close-modal { float: none; display: block; position: sticky; top: 0; z-index: 2; background: #fff; padding: 16px 0; font-size: 17px; color: #4A2C1A; border-bottom: 1px solid #E4D5C6; margin-bottom: 20px; }
     </style>
+
+    <style id="visual-novo">
+        body{background:#FAF4EE;color:#2B1810;padding:0;line-height:1.65}
+        .container{max-width:960px;margin:0 auto;padding:0 16px 48px;background:none;box-shadow:none;border-radius:0}
+        header{margin:0 -16px 28px;padding:56px 24px 64px;text-align:center;background:linear-gradient(150deg,#6B4226,#33200F);border-radius:0 0 32px 32px;border:0}
+        header h1{color:#fff;font-size:clamp(30px,6vw,46px);line-height:1.15;margin:0 0 12px}
+        header .subtitle{color:#F1E7DD;font-size:18px;margin:0}
+        .intro-box,.disclaimer{background:#fff;border:1px solid #EADBCB;border-left:1px solid #EADBCB;border-radius:18px;padding:26px 22px;box-shadow:0 8px 24px rgba(74,44,26,.07);margin-bottom:28px;color:#2B1810}
+        .intro-box h3{color:#4A2C1A;font-size:22px}
+        .tabs{display:flex;flex-wrap:nowrap;gap:6px;padding:6px;margin:0 0 22px;background:#F1E7DD;border:0;border-radius:16px}
+        .tab-btn{flex:1;margin:0;padding:13px 8px;border:0;border-radius:12px;background:none;color:#6B4226;font-size:14px;font-weight:700}
+        .tab-btn.active{background:#4A2C1A;color:#fff;border:0}
+        .countries-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+        .country-card{background:#fff;border:1px solid #EADBCB;border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(74,44,26,.08);transition:transform .2s,box-shadow .2s,border-color .2s}
+        .country-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(74,44,26,.18);border-color:#A9774C}
+        .country-card:focus-visible{outline:3px solid #4A2C1A;outline-offset:3px}
+        .country-card h2{color:#2B1810;font-size:22px;margin:0 0 14px}
+        .flag{font-size:36px}
+        .info-grid{display:block}
+        .info-item{display:flex;justify-content:space-between;gap:14px;padding:9px 0;background:none;border:0;border-bottom:1px solid #F1E7DD;border-radius:0;text-align:right}
+        .info-label{color:#6B4226;font-size:13px;text-align:left;margin:0}
+        .info-value{color:#2B1810;font-size:14px;font-weight:700}
+        .click-to-expand{margin-top:16px;padding:13px;border-radius:12px;background:#4A2C1A;color:#fff;text-align:center;font-weight:700;border:0}
+        .modal{background:#FAF4EE}
+        .modal-content{background:#FAF4EE;padding:0 16px 60px}
+        .close-modal{background:#FAF4EE;font-size:16px}
+        .modal h2{font-size:30px;margin:0 0 18px}
+        .atalhos{display:flex;gap:8px;overflow-x:auto;padding:0 0 18px}
+        .atalhos button{flex:none;padding:9px 14px;border:1px solid #D9C4AE;border-radius:99px;background:#fff;color:#4A2C1A;font:600 13px inherit;cursor:pointer}
+        .modal-section{background:#fff;border:1px solid #EADBCB;border-radius:18px;padding:22px 18px;margin-bottom:16px;scroll-margin-top:70px}
+        .modal-section h3{color:#4A2C1A;font-size:18px;margin:0 0 12px;padding:0;border:0}
+        .expense-table{width:100%;border-collapse:collapse}
+        .expense-table td{padding:11px 4px;background:none;border:0;border-bottom:1px solid #F1E7DD}
+        .step{display:flex;gap:14px;background:none;border:0;padding:0 0 18px;margin:0}
+        .step-number{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#4A2C1A;color:#fff;font-weight:700}
+        .doc-list{background:none;border:0;padding:0}
+        .doc-list h4{display:none}
+        .doc-list ul{list-style:none;padding:0;margin:0}
+        .doc-list li{display:flex;gap:12px;align-items:flex-start;padding:12px;margin-bottom:8px;border:1px solid #EADBCB;border-radius:12px;cursor:pointer;transition:background .15s}
+        .doc-list li:before{content:"";flex:none;width:22px;height:22px;border:2px solid #6B4226;border-radius:6px;color:#fff;font:700 14px/22px sans-serif;text-align:center;position:static;margin:0}
+        .doc-list li.feito{background:#F6EDE4}
+        .doc-list li.feito:before{content:"✓";background:#6B4226}
+        .contagem{color:#6B4226;font-size:14px;font-weight:700;margin:0 0 12px}
+        .hack-box,.warning,.sources{background:#F6EDE4;border:1px solid #E4D5C6;border-radius:18px;padding:20px 18px;margin-top:16px}
+        .modal a,.disclaimer a{color:#4A2C1A;overflow-wrap:anywhere}
+        @media (max-width:600px){.countries-grid{grid-template-columns:1fr}}
+    </style>
 </head>
 <body>
     <div class="container">
@@ -465,56 +512,113 @@
         </div>
 
         
-        <section id="quiz" style="background:#4A2C1A;color:#fff;border-radius:12px;padding:24px;margin:0 0 30px;">
-            <h2 style="color:#fff;text-align:center;margin:0 0 20px;padding-bottom:18px;border-bottom:2px solid rgba(255,255,255,0.35);">Quiz - Veja se você é elegível</h2>
-            <div id="quiz-box"></div>
+        <section id="quiz">
+            <style>
+                #quiz{background:linear-gradient(160deg,#5A3620,#33200F);color:#fff;border-radius:22px;padding:28px 22px;margin:0 0 30px;box-shadow:0 18px 40px rgba(43,24,16,.28)}
+                #quiz .selo{display:table;margin:0 auto 10px;padding:5px 14px;border-radius:99px;background:rgba(255,255,255,.14);font-size:12px;font-weight:700;letter-spacing:1.5px}
+                #quiz h2{color:#fff;text-align:center;font-size:24px;line-height:1.25;margin:0 0 22px}
+                #quiz .barra{height:8px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+                #quiz .barra i{display:block;height:100%;background:#fff;border-radius:99px;transition:width .4s ease}
+                #quiz .passo{font-size:13px;color:#E4D5C6;margin:10px 0 0;text-align:right}
+                #quiz .tela{animation:quizEntra .35s ease}
+                #quiz .icone{font-size:46px;text-align:center;margin:12px 0 8px}
+                #quiz .pergunta{color:#fff;font-size:20px;font-weight:600;line-height:1.35;text-align:center;margin:0 0 20px}
+                #quiz button{font-family:inherit;cursor:pointer}
+                #quiz .opcao{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:15px 16px;border:2px solid transparent;border-radius:14px;background:#fff;color:#2B1810;font-size:16px;font-weight:600;text-align:left;transition:transform .15s,box-shadow .15s,background .15s}
+                #quiz .opcao:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.25);border-color:#A9774C}
+                #quiz .opcao b{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#F1E7DD;color:#4A2C1A}
+                #quiz .opcao.marcada{background:#F6EDE4;border-color:#A9774C}
+                #quiz .opcao.marcada b{background:#4A2C1A;color:#fff}
+                #quiz .link{display:block;margin:10px auto 0;padding:8px 12px;border:0;background:none;color:#E4D5C6;font-size:14px;text-decoration:underline}
+                #quiz .paises{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 16px}
+                #quiz .pais{padding:16px 10px;border:0;border-radius:14px;background:#fff;color:#2B1810;font-size:15px;font-weight:700;transition:transform .15s}
+                #quiz .pais:hover{transform:translateY(-3px)}
+                #quiz .pais span{display:block;font-size:34px;margin-bottom:4px}
+                #quiz .pais small{display:block;margin-top:4px;color:#6B4226;font-size:12px;font-weight:500}
+                #quiz .aviso{background:rgba(255,255,255,.12);border-radius:12px;padding:14px 16px;margin:0 0 12px;color:#fff;font-size:15px;line-height:1.6}
+                #quiz button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+                @keyframes quizEntra{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+                @media (prefers-reduced-motion:reduce){#quiz *{animation:none!important;transition:none!important}}
+            </style>
+            <span class="selo">QUIZ</span>
+            <h2>Veja se você é elegível</h2>
+            <div class="barra"><i id="quiz-barra"></i></div>
+            <p class="passo" id="quiz-passo"></p>
+            <div id="quiz-box" aria-live="polite"></div>
         </section>
         <script>
         (function(){
             const Q=[
-                ['pass','Você tem passaporte de algum país da Europa?',['Sim','Não']],
-                ['idade','Quantos anos você tem?',['Menos de 18','De 18 a 30','31 ou mais']],
-                ['estudo','Depois do ensino médio, você já estudou 2 anos ou mais?',['Sim','Não']],
-                ['ingles','Você consegue provar que sabe inglês, com teste ou estudo em inglês?',['Sim','Não']]
+                ['pass','🧳','Você tem passaporte de algum país da Europa?',['Sim','Não']],
+                ['idade','🎂','Quantos anos você tem?',['Menos de 18','De 18 a 30','31 ou mais']],
+                ['estudo','🎓','Depois do ensino médio, você já estudou 2 anos ou mais?',['Sim','Não']],
+                ['ingles','💬','Você consegue provar que sabe inglês, com teste ou estudo em inglês?',['Sim','Não']]
             ];
-            const box=document.getElementById('quiz-box');
-            let r={},i=0;
-            function botao(t,f){const b=document.createElement('button');b.type='button';b.textContent=t;
-                b.style.cssText='display:block;width:100%;text-align:left;margin:8px 0;padding:14px 16px;border:0;border-radius:8px;background:#fff;color:#2B1810;font-size:16px;font-weight:600;cursor:pointer;';
-                b.onclick=f;return b;}
-            function voltar(){
-                if(!i)return;
-                box.appendChild(botao('← Voltar à pergunta anterior',()=>{i--;delete r[Q[i][0]];pergunta();}));
-            }
+            const box=document.getElementById('quiz-box'),barra=document.getElementById('quiz-barra'),passo=document.getElementById('quiz-passo');
+            let r={},i=0,travado=false;
+            function el(tag,classe,html){const e=document.createElement(tag);e.className=classe;if(html!==undefined)e.innerHTML=html;if(tag==='button')e.type='button';return e;}
+            function link(t,f){const b=el('button','link',t);b.onclick=f;return b;}
+            function voltar(){i--;pergunta();}
+            function terminou(){return i===Q.length||(i>0&&(r.pass==='Sim'||(r.idade&&r.idade!=='De 18 a 30')));}
             function pergunta(){
-                if(i===Q.length||r.pass==='Sim'||(r.idade&&r.idade!=='De 18 a 30'))return fim();
-                const [k,t,op]=Q[i];
-                box.innerHTML='<p style="color:#E4D5C6;font-size:14px;margin-bottom:6px;">Pergunta '+(i+1)+' de '+Q.length+'</p><p style="color:#fff;font-size:18px;font-weight:500;margin-bottom:14px;">'+t+'</p>';
-                op.forEach(o=>box.appendChild(botao(o,()=>{r[k]=o;i++;pergunta();})));
-                voltar();
+                travado=false;
+                const [k,icone,t,op]=Q[i];
+                barra.style.width=(i/Q.length*100)+'%';
+                passo.textContent='Pergunta '+(i+1)+' de '+Q.length;
+                const tela=el('div','tela','<div class="icone">'+icone+'</div><p class="pergunta">'+t+'</p>');
+                op.forEach((o,n)=>{
+                    const b=el('button','opcao'+(r[k]===o?' marcada':''),'<b>'+'ABC'[n]+'</b>'+o);
+                    b.onclick=()=>{
+                        if(travado)return;travado=true;
+                        tela.querySelectorAll('.opcao').forEach(x=>x.classList.remove('marcada'));
+                        b.classList.add('marcada');
+                        r[k]=o;
+                        Q.slice(i+1).forEach(q=>delete r[q[0]]);
+                        i++;
+                        setTimeout(()=>terminou()?fim():pergunta(),250);
+                    };
+                    tela.appendChild(b);
+                });
+                if(i)tela.appendChild(link('← Voltar à pergunta anterior',voltar));
+                box.replaceChildren(tela);
             }
-            function lista(t,itens){return '<p style="color:#fff;font-weight:700;margin:12px 0 6px;">'+t+'</p><ul style="padding-left:20px;line-height:1.8;color:#fff;">'+itens.map(x=>'<li>'+x+'</li>').join('')+'</ul>';}
             function fim(){
-                let h;
-                const outros=['Visto de estudante: você vai para estudar','Voluntariado: você ajuda e ganha lugar para dormir. Confira qual visto o país pede'];
+                barra.style.width='100%';
+                passo.textContent='Seu resultado';
+                const tela=el('div','tela');
+                const aviso=t=>tela.appendChild(el('p','aviso',t));
+                const titulo=(icone,t)=>tela.append(el('div','icone',icone),el('p','pergunta',t));
                 if(r.pass==='Sim'){
-                    h=lista('Você não precisa deste visto na Europa.',['Com passaporte europeu você pode morar e trabalhar na União Europeia','Para a Austrália e outros países de fora, veja a aba "Com Dupla Cidadania"']);
+                    titulo('🇪🇺','Você não precisa deste visto na Europa.');
+                    aviso('Com passaporte europeu você pode morar e trabalhar na União Europeia.');
+                    aviso('Para a Austrália e outros países de fora, veja a aba "Com Dupla Cidadania".');
                 }else if(r.idade!=='De 18 a 30'){
-                    const o=r.idade==='Menos de 18'?['Espere fazer 18 anos. Enquanto isso, junte dinheiro']:outros;
-                    h=lista('Agora este visto não dá para você.',o);
+                    titulo('🧭','Agora este visto não dá para você.');
+                    if(r.idade==='Menos de 18')aviso('Espere fazer 18 anos. Enquanto isso, junte dinheiro.');
+                    else{
+                        aviso('🎓 <strong>Visto de estudante:</strong> você vai para estudar.');
+                        aviso('🤝 <strong>Voluntariado:</strong> você ajuda e ganha lugar para dormir. Confira qual visto o país pede.');
+                    }
                 }else{
-                    const sim=['Alemanha','França','Nova Zelândia','Coreia do Sul'];
+                    titulo('🎉','Boa notícia! Pela sua idade, você pode tentar:');
+                    const ids=['alemanha','franca','nova-zelandia','coreia-sul'];
                     const falta=[];
                     if(r.estudo!=='Sim')falta.push('2 anos de estudo depois do ensino médio');
                     if(r.ingles!=='Sim')falta.push('a prova de inglês');
-                    if(!falta.length)sim.push('Austrália');
-                    h=lista('Boa notícia! Pela sua idade, você pode tentar:',sim);
-                    if(falta.length)h+=lista('Para a Austrália ainda falta:',falta);
-                    h+='<p style="color:#fff;margin-top:12px;">Agora olhe o país aqui embaixo e veja quanto dinheiro ele pede. Este teste não garante o visto.</p>';
+                    if(!falta.length)ids.push('australia');
+                    const grade=el('div','paises');
+                    ids.forEach(id=>{
+                        const c=countries['sem-dupla'].find(x=>x.id===id);
+                        const b=el('button','pais','<span>'+c.emoji+'</span>'+c.name+'<small>Ver passo a passo →</small>');
+                        b.onclick=()=>openModal(c);
+                        grade.appendChild(b);
+                    });
+                    tela.appendChild(grade);
+                    if(falta.length)aviso('<strong>Para a Austrália ainda falta:</strong> '+falta.join(' e ')+'.');
+                    aviso('Este teste não garante o visto. Confira quanto dinheiro cada país pede.');
                 }
-                box.innerHTML=h;
-                voltar();
-                box.appendChild(botao('Fazer de novo',()=>{r={};i=0;pergunta();}));
+                tela.append(link('← Voltar à pergunta anterior',voltar),link('↻ Fazer de novo',()=>{r={};i=0;pergunta();}));
+                box.replaceChildren(tela);
             }
             pergunta();
         })();
@@ -953,6 +1057,47 @@
 
         // Renderizar países ao carregar
         renderCountries();
+    </script>
+<script>
+        (function(){
+            document.querySelectorAll('.country-card').forEach(c=>{
+                c.tabIndex=0;c.setAttribute('role','button');
+                c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();c.click();}});
+            });
+            const body=document.getElementById('modalBody');
+            function preparar(){
+                const titulo=body.querySelector('h2'), secoes=body.querySelectorAll('.modal-section');
+                if(!titulo||!secoes.length||body.querySelector('.atalhos'))return;
+                const nav=document.createElement('div');nav.className='atalhos';
+                secoes.forEach(sec=>{
+                    const h=sec.querySelector('h3');if(!h)return;
+                    const t=h.textContent;
+                    const nome=t.includes('Custos')?'Custos':t.includes('Documentos')?'Documentos':t.includes('Passo')?'Passo a passo':null;
+                    if(!nome)return;
+                    const b=document.createElement('button');b.type='button';b.textContent=nome;
+                    b.onclick=()=>sec.scrollIntoView({behavior:'smooth'});
+                    nav.appendChild(b);
+                });
+                titulo.after(nav);
+                const itens=[...body.querySelectorAll('.doc-list li')];
+                if(!itens.length)return;
+                const chave='docs:'+titulo.textContent.trim();
+                let feitos=[];try{feitos=JSON.parse(localStorage.getItem(chave))||[];}catch(e){}
+                const conta=document.createElement('p');conta.className='contagem';
+                const atualizar=()=>{conta.textContent='Você já separou '+itens.filter(x=>x.classList.contains('feito')).length+' de '+itens.length+'. Toque para marcar.';};
+                itens.forEach(li=>{
+                    li.tabIndex=0;li.setAttribute('role','checkbox');
+                    const marcar=v=>{li.classList.toggle('feito',v);li.setAttribute('aria-checked',v);};
+                    marcar(feitos.includes(li.textContent));
+                    li.onclick=()=>{marcar(!li.classList.contains('feito'));atualizar();
+                        try{localStorage.setItem(chave,JSON.stringify(itens.filter(x=>x.classList.contains('feito')).map(x=>x.textContent)));}catch(e){}};
+                    li.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();li.click();}};
+                });
+                atualizar();
+                body.querySelector('.doc-list').prepend(conta);
+            }
+            new MutationObserver(preparar).observe(body,{childList:true});
+        })();
     </script>
 </body>
 </html>
