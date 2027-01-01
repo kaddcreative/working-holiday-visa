@@ -478,11 +478,16 @@
             function botao(t,f){const b=document.createElement('button');b.type='button';b.textContent=t;
                 b.style.cssText='display:block;width:100%;text-align:left;margin:8px 0;padding:14px 16px;border:0;border-radius:8px;background:#fff;color:#2B1810;font-size:16px;font-weight:600;cursor:pointer;';
                 b.onclick=f;return b;}
+            function voltar(){
+                if(!i)return;
+                box.appendChild(botao('← Voltar à pergunta anterior',()=>{i--;delete r[Q[i][0]];pergunta();}));
+            }
             function pergunta(){
                 if(i===Q.length||r.pass==='Sim'||(r.idade&&r.idade!=='De 18 a 30'))return fim();
                 const [k,t,op]=Q[i];
                 box.innerHTML='<p style="color:#fff;font-size:18px;font-weight:700;margin-bottom:8px;">'+t+'</p>';
                 op.forEach(o=>box.appendChild(botao(o,()=>{r[k]=o;i++;pergunta();})));
+                voltar();
             }
             function lista(t,itens){return '<p style="color:#fff;font-weight:700;margin:12px 0 6px;">'+t+'</p><ul style="padding-left:20px;line-height:1.8;color:#fff;">'+itens.map(x=>'<li>'+x+'</li>').join('')+'</ul>';}
             function fim(){
@@ -504,6 +509,7 @@
                     h+='<p style="color:#fff;margin-top:12px;">Agora olhe o país aqui embaixo e veja quanto dinheiro ele pede. Este teste não garante o visto.</p>';
                 }
                 box.innerHTML=h;
+                voltar();
                 box.appendChild(botao('Fazer de novo',()=>{r={};i=0;pergunta();}));
             }
             pergunta();
