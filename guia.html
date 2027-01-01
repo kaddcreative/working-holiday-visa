@@ -461,7 +461,7 @@
 
         
         <section id="quiz" style="background:#4A2C1A;color:#fff;border-radius:12px;padding:24px;margin:0 0 30px;">
-            <h2 style="color:#fff;margin-bottom:8px;">Quiz - Veja se você é elegível</h2>
+            <h2 style="color:#fff;text-align:center;margin:0 0 20px;padding-bottom:18px;border-bottom:2px solid rgba(255,255,255,0.35);">Quiz - Veja se você é elegível</h2>
             <div id="quiz-box"></div>
         </section>
         <script>
@@ -484,7 +484,7 @@
             function pergunta(){
                 if(i===Q.length||r.pass==='Sim'||(r.idade&&r.idade!=='De 18 a 30'))return fim();
                 const [k,t,op]=Q[i];
-                box.innerHTML='<p style="color:#fff;font-size:18px;font-weight:700;margin-bottom:8px;">'+t+'</p>';
+                box.innerHTML='<p style="color:#E4D5C6;font-size:14px;margin-bottom:6px;">Pergunta '+(i+1)+' de '+Q.length+'</p><p style="color:#fff;font-size:18px;font-weight:500;margin-bottom:14px;">'+t+'</p>';
                 op.forEach(o=>box.appendChild(botao(o,()=>{r[k]=o;i++;pergunta();})));
                 voltar();
             }
